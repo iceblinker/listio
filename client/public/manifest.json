@@ -1,6 +1,6 @@
 {
   "id": "org.listio.addon",
-  "version": "2.6.7",
+  "version": "2.7.0",
   "name": "Listio",
   "description": "Create custom movie and TV catalogs for Stremio",
   "resources": [
