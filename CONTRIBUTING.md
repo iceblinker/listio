@@ -1,6 +1,6 @@
-# Contributing to TMDB Discover+
+# Contributing to Listio
 
-Thank you for your interest in contributing to TMDB Discover+! This document provides guidelines and information for contributors.
+Thank you for your interest in contributing to Listio! This document provides guidelines and information for contributors.
 
 ## 📋 Table of Contents
 
@@ -27,12 +27,12 @@ This project adheres to a code of conduct. By participating, you are expected to
 1. **Fork the repository** on GitHub
 2. **Clone your fork** locally:
    ```bash
-   git clone https://github.com/YOUR_USERNAME/tmdb-discover-plus.git
-   cd tmdb-discover-plus
+   git clone https://github.com/YOUR_USERNAME/listio.git
+   cd listio
    ```
 3. **Add the upstream remote**:
    ```bash
-   git remote add upstream https://github.com/semi-column/tmdb-discover-plus.git
+   git remote add upstream https://github.com/semi-column/listio.git
    ```
 
 ## Development Setup

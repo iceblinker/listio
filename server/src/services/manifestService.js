@@ -10,11 +10,9 @@ const log = createLogger('manifestService');
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 
 const ADDON_VARIANT = process.env.ADDON_VARIANT || '';
-const ADDON_ID = ADDON_VARIANT
-  ? `community.tmdb.discover.plus.${ADDON_VARIANT}`
-  : 'community.tmdb.discover.plus';
-const ADDON_NAME = 'TMDB Discover+';
-const ADDON_DESCRIPTION = 'Create custom movie and TV catalogs with powerful TMDB filters';
+const ADDON_ID = ADDON_VARIANT ? `org.listio.addon.${ADDON_VARIANT}` : 'org.listio.addon';
+const ADDON_NAME = 'Listio';
+const ADDON_DESCRIPTION = 'Create custom movie and TV catalogs for Stremio';
 const pkg = JSON.parse(fs.readFileSync(path.join(__dirname, '../../package.json'), 'utf8'));
 const ADDON_VERSION = pkg.version;
 const TMDB_PAGE_SIZE = 20;

@@ -1,4 +1,4 @@
-# TMDB Discover+
+# Listio
 
 A powerful Stremio addon that lets you create custom movie and TV show catalogs using TMDB's extensive filtering system.
 
@@ -53,7 +53,7 @@ A powerful Stremio addon that lets you create custom movie and TV show catalogs 
 
 ### Use the Public Instance
 
-Visit the public instance at `https://tmdb-discover-plus.beamup.dev` and:
+Visit the public instance at `https://listio.beamup.dev` and:
 
 1. Enter your TMDB API key
 2. Create catalogs with your preferred filters
@@ -63,12 +63,12 @@ Visit the public instance at `https://tmdb-discover-plus.beamup.dev` and:
 
 ### Docker (Recommended)
 
-The easiest way to self-host TMDB Discover+ with full persistence and caching:
+The easiest way to self-host Listio with full persistence and caching:
 
 ```bash
 # Clone the repository
-git clone https://github.com/semi-column/tmdb-discover-plus.git
-cd tmdb-discover-plus
+git clone https://github.com/semi-column/listio.git
+cd listio
 
 # Copy environment file
 cp .env.example .env
@@ -107,8 +107,8 @@ The addon will be available at `http://localhost:7000`
 
 ```bash
 # Clone the repository
-git clone https://github.com/semi-column/tmdb-discover-plus.git
-cd tmdb-discover-plus
+git clone https://github.com/semi-column/listio.git
+cd listio
 
 # Install all dependencies
 npm run install:all
@@ -171,7 +171,7 @@ Create a `.env` file from `.env.example`:
 ```bash
 # Database Configuration
 DATABASE_DRIVER=postgres
-POSTGRES_URI=postgres://user:pass@localhost:5432/tmdb_discover
+POSTGRES_URI=postgres://user:pass@localhost:5432/listio
 # MONGODB_URI=mongodb+srv://...
 
 # Cache Configuration
@@ -280,8 +280,8 @@ Returns server status, uptime, and database connection state.
 
 ```bash
 # Clone and install
-git clone https://github.com/semi-column/tmdb-discover-plus.git
-cd tmdb-discover-plus
+git clone https://github.com/semi-column/listio.git
+cd listio
 npm run install:all
 
 # Start development servers (frontend + backend)
@@ -294,7 +294,7 @@ npm run dev
 ### Project Structure
 
 ```
-tmdb-discover-plus/
+listio/
 ├── client/                 # React frontend
 │   ├── src/
 │   │   ├── components/     # React components

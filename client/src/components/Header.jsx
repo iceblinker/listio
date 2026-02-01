@@ -8,11 +8,9 @@ export function Header({ stats }) {
       <div className="container">
         <div className="header-content">
           <div className="logo">
-            <img src="/logo.png" alt="TMDB Discover+" className="logo-image" />
+            <img src="/logo.png" alt="Listio" className="logo-image" />
             <div>
-              <h1>
-                TMDB Discover<span className="plus">+</span>
-              </h1>
+              <h1>Listio</h1>
               <span className="logo-subtitle">Custom Catalogs for Stremio</span>
             </div>
           </div>

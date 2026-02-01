@@ -202,7 +202,7 @@ async function start() {
     await initStorage();
 
     server = app.listen(PORT, '0.0.0.0', () => {
-      log.info(`TMDB Discover+ running at http://0.0.0.0:${PORT}`);
+      log.info(`Listio running at http://0.0.0.0:${PORT}`);
       log.info(`Configure at http://localhost:${PORT}/configure`);
       log.info(`Health check at http://localhost:${PORT}/health`);
     });

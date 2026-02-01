@@ -1,6 +1,6 @@
 {
-  "name": "tmdb-discover-plus",
-  "description": "TMDB Discover+ - Custom Catalog Builder for Stremio",
+  "name": "listio",
+  "description": "Listio - Custom Catalog Builder for Stremio",
   "keywords": ["stremio", "addon", "tmdb"],
   "healthchecks": {
     "web": [

@@ -1,8 +1,8 @@
 {
-  "id": "community.tmdb.discover.plus",
+  "id": "org.listio.addon",
   "version": "2.6.7",
-  "name": "TMDB Discover+",
-  "description": "Create custom movie and TV catalogs for Stremio with powerful TMDB filters",
+  "name": "Listio",
+  "description": "Create custom movie and TV catalogs for Stremio",
   "resources": [
     "catalog",
     "meta"

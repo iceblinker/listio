@@ -1,7 +1,7 @@
 {
-  "name": "tmdb-discover-plus",
+  "name": "listio",
   "version": "2.6.7",
-  "description": "TMDB Discover+ - Custom Catalog Builder for Stremio",
+  "description": "Listio - Custom Catalog Builder for Stremio",
   "main": "server/src/index.js",
   "type": "module",
   "engines": {
